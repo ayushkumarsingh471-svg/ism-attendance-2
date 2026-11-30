@@ -10,7 +10,7 @@ from fastapi.responses import HTMLResponse, JSONResponse, StreamingResponse, Fil
 from sqlalchemy import create_engine, text
 from sqlalchemy.pool import NullPool
 
-app = FastAPI(title="ISM Attendance ERP - Final Full Edition")
+app = FastAPI(title="ISM Attendance ERP System")
 
 # Base directory path for Vercel & Local compatibility
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
